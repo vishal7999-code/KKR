@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Explore stunning destinations and packages with our modern travel agency landing page." />
+  <title>Wanderly Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- =================== NAVBAR =================== -->
+  <header class="navbar" id="navbar" aria-label="Primary Navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="Wanderly Travels Home">Wanderly</a>
+      <nav class="nav" role="navigation">
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#destinations">Destinations</a></li>
+          <li><a class="nav-link" href="#packages">Packages</a></li>
+          <li><a class="nav-link" href="#why">Why Us</a></li>
+          <li><a class="nav-link" href="#testimonials">Reviews</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="btn ghost small" aria-label="Toggle dark mode">🌓</button>
+    </div>
+  </header>
+
+  <!-- =================== HERO =================== -->
+  <main id="home" class="hero" role="main" tabindex="-1">
+    <div class="hero-media" role="img" aria-label="Sunrise over mountains and sea"></div>
+    <div class="container hero-content">
+      <h1 class="headline reveal-up">Find Your Next Adventure</h1>
+      <p class="subhead reveal-up" style="--delay: .1s">Bespoke trips, curated stays, and unforgettable experiences around the world.</p>
+      <div class="cta-group reveal-up" style="--delay: .2s">
+        <a href="#packages" class="btn primary">Explore Packages</a>
+        <button class="btn glass" id="openModal">Get a Quote</button>
+      </div>
+      <form class="quick-search reveal-up" style="--delay: .3s" aria-label="Search trips (UI only)">
+        <label>
+          <span class="sr-only">Destination</span>
+          <input type="text" placeholder="Where to?" aria-label="Destination" />
+        </label>
+        <label>
+          <span class="sr-only">Dates</span>
+          <input type="text" placeholder="Dates" aria-label="Dates (visual only)" />
+        </label>
+        <label>
+          <span class="sr-only">Guests</span>
+          <input type="number" min="1" placeholder="Guests" aria-label="Guests" />
+        </label>
+        <button type="button" class="btn primary">Search</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- =================== DESTINATIONS =================== -->
+  <section id="destinations" class="section">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="reveal-up">Featured Destinations</h2>
+        <p class="muted reveal-up" style="--delay:.05s">Handpicked places loved by our travelers.</p>
+      </header>
+      <div class="grid destinations-grid">
+        <!-- 6 destination cards -->
+        <article class="card destination reveal-up" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop" alt="Maldives beach" />
+          <div class="card-body">
+            <h3>Maldives</h3>
+            <p>Overwater villas, turquoise lagoons, and endless sunshine.</p>
+          </div>
+        </article>
+        <article class="card destination reveal-up" tabindex="0" style="--delay:.05s">
+          <img src="https://images.unsplash.com/photo-1505764706515-aa95265c5abc?q=80&w=1200&auto=format&fit=crop" alt="Tokyo cityscape" />
+          <div class="card-body">
+            <h3>Tokyo</h3>
+            <p>Neon nights, ancient temples, and exquisite cuisine.</p>
+          </div>
+        </article>
+        <article class="card destination reveal-up" tabindex="0" style="--delay:.1s">
+          <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1200&auto=format&fit=crop" alt="Santorini cliffs" />
+          <div class="card-body">
+            <h3>Santorini</h3>
+            <p>Cliffside sunsets, whitewashed villages, and blue domes.</p>
+          </div>
+        </article>
+        <article class="card destination reveal-up" tabindex="0" style="--delay:.15s">
+          <img src="https://images.unsplash.com/photo-1483721310020-03333e577078?q=80&w=1200&auto=format&fit=crop" alt="Safari in Kenya" />
+          <div class="card-body">
+            <h3>Kenya</h3>
+            <p>Big Five safaris and breathtaking savannah landscapes.</p>
+          </div>
+        </article>
+        <article class="card destination reveal-up" tabindex="0" style="--delay:.2s">
+          <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?q=80&w=1200&auto=format&fit=crop" alt="Paris Eiffel Tower" />
+          <div class="card-body">
+            <h3>Paris</h3>
+            <p>Romance, art, and world-class gastronomy by the Seine.</p>
+          </div>
+        </article>
+        <article class="card destination reveal-up" tabindex="0" style="--delay:.25s">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1200&auto=format&fit=crop" alt="Peru Machu Picchu" />
+          <div class="card-body">
+            <h3>Peru</h3>
+            <p>Incan wonders, Andean peaks, and vibrant cultures.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== PACKAGES =================== -->
+  <section id="packages" class="section alt">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="reveal-up">Travel Packages</h2>
+        <p class="muted reveal-up" style="--delay:.05s">Choose a style that fits your vibe.</p>
+      </header>
+
+      <div class="package-filter reveal-up" role="tablist" aria-label="Package type filter">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="chip" data-filter="adventure" role="tab">Adventure</button>
+        <button class="chip" data-filter="luxury" role="tab">Luxury</button>
+        <button class="chip" data-filter="budget" role="tab">Budget</button>
+        <button class="chip" data-filter="family" role="tab">Family</button>
+      </div>
+
+      <div class="grid packages-grid">
+        <article class="card package reveal-up" data-type="adventure">
+          <div class="card-badge">From <span class="price" data-price="1599">$1,599</span></div>
+          <h3>Alpine Adventure</h3>
+          <ul class="features">
+            <li>Guided hikes</li>
+            <li>Mountain cabin stays</li>
+            <li>Local cuisine tour</li>
+          </ul>
+          <button class="btn ghost open-package" data-title="Alpine Adventure" data-price="1599">Details</button>
+        </article>
+        <article class="card package reveal-up" data-type="luxury" style="--delay:.05s">
+          <div class="card-badge">From <span class="price" data-price="3299">$3,299</span></div>
+          <h3>Island Luxury</h3>
+          <ul class="features">
+            <li>5-star resort</li>
+            <li>Private transfers</li>
+            <li>Fine dining</li>
+          </ul>
+          <button class="btn ghost open-package" data-title="Island Luxury" data-price="3299">Details</button>
+        </article>
+        <article class="card package reveal-up" data-type="budget" style="--delay:.1s">
+          <div class="card-badge">From <span class="price" data-price="899">$899</span></div>
+          <h3>Backpacker Basics</h3>
+          <ul class="features">
+            <li>Hostel stays</li>
+            <li>City passes</li>
+            <li>Group meetups</li>
+          </ul>
+          <button class="btn ghost open-package" data-title="Backpacker Basics" data-price="899">Details</button>
+        </article>
+        <article class="card package reveal-up" data-type="family" style="--delay:.15s">
+          <div class="card-badge">From <span class="price" data-price="1299">$1,299</span></div>
+          <h3>Family Fun</h3>
+          <ul class="features">
+            <li>Kid-friendly hotels</li>
+            <li>Theme park tickets</li>
+            <li>Flexible itineraries</li>
+          </ul>
+          <button class="btn ghost open-package" data-title="Family Fun" data-price="1299">Details</button>
+        </article>
+      </div>
+
+      <div class="currency-toggle reveal-up">
+        <label for="currency">Currency:</label>
+        <select id="currency" aria-label="Currency selector">
+          <option value="USD" selected>USD $</option>
+          <option value="EUR">EUR €</option>
+          <option value="GBP">GBP £</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== WHY US =================== -->
+  <section id="why" class="section">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="reveal-up">Why Choose Us</h2>
+        <p class="muted reveal-up" style="--delay:.05s">Travel smarter with a trusted partner.</p>
+      </header>
+      <div class="grid why-grid">
+        <div class="why-item reveal-up">
+          <div class="icon">🗺️</div>
+          <h3>Expert Planning</h3>
+          <p>From visas to villas, every detail handled.</p>
+        </div>
+        <div class="why-item reveal-up" style="--delay:.05s">
+          <div class="icon">💬</div>
+          <h3>24/7 Support</h3>
+          <p>Real humans, real-time assistance wherever you are.</p>
+        </div>
+        <div class="why-item reveal-up" style="--delay:.1s">
+          <div class="icon">⚡</div>
+          <h3>Best Value</h3>
+          <p>Exclusive rates and perks you won't find elsewhere.</p>
+        </div>
+        <div class="why-item reveal-up" style="--delay:.15s">
+          <div class="icon">🌿</div>
+          <h3>Sustainable</h3>
+          <p>Partnering with eco-minded operators worldwide.</p>
+        </div>
+      </div>
+      <div class="stats reveal-up" style="--delay:.2s">
+        <div class="stat"><span class="count" data-target="12000">0</span>+ Happy Travelers</div>
+        <div class="stat"><span class="count" data-target="85">0</span> Countries</div>
+        <div class="stat"><span class="count" data-target="350">0</span> Partners</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== TESTIMONIALS =================== -->
+  <section id="testimonials" class="section alt">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="reveal-up">Traveler Stories</h2>
+        <p class="muted reveal-up" style="--delay:.05s">What our customers are saying.</p>
+      </header>
+
+      <div class="carousel" aria-roledescription="carousel">
+        <button class="carousel-control prev" aria-label="Previous testimonial">‹</button>
+        <div class="carousel-track" id="testimonialTrack">
+          <figure class="testimonial">
+            <img class="avatar" src="https://randomuser.me/api/portraits/women/65.jpg" alt="Jane from USA" />
+            <blockquote>Best trip of my life! Everything was seamless and magical.</blockquote>
+            <figcaption>Jane, USA ★★★★★</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <img class="avatar" src="https://randomuser.me/api/portraits/men/12.jpg" alt="Carlos from Spain" />
+            <blockquote>Incredible attention to detail. Highly recommend the luxury packages.</blockquote>
+            <figcaption>Carlos, Spain ★★★★★</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <img class="avatar" src="https://randomuser.me/api/portraits/women/28.jpg" alt="Aisha from UAE" />
+            <blockquote>Great value and outstanding support throughout our family trip.</blockquote>
+            <figcaption>Aisha, UAE ★★★★☆</figcaption>
+          </figure>
+        </div>
+        <button class="carousel-control next" aria-label="Next testimonial">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== NEWSLETTER / CONTACT =================== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="newsletter">
+          <h2 class="reveal-up">Stay in the Loop</h2>
+          <p class="muted reveal-up" style="--delay:.05s">Subscribe for travel deals and tips. UI only.</p>
+          <form id="newsletterForm" class="newsletter-form reveal-up" novalidate>
+            <label for="newsletterEmail" class="sr-only">Email</label>
+            <input id="newsletterEmail" type="email" placeholder="Enter your email" required aria-required="true" />
+            <button type="submit" class="btn primary">Subscribe</button>
+            <p class="form-message" id="newsletterMessage" role="status" aria-live="polite"></p>
+          </form>
+          <div class="socials reveal-up" style="--delay:.1s">
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="Facebook">📘</a>
+          </div>
+        </div>
+        <div class="contact-details">
+          <h2 class="reveal-up">Contact Us</h2>
+          <ul class="contact-list reveal-up" style="--delay:.05s">
+            <li>📍 123 Traveler Ave, Globe City</li>
+            <li>☎️ +1 (555) 123-4567</li>
+            <li>✉️ hello@wanderly.example</li>
+          </ul>
+          <div class="map-placeholder reveal-up" style="--delay:.1s" aria-label="Map placeholder (static)">
+            <div class="map"></div>
+            <p class="muted">Interactive map (visual only).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== FOOTER =================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Wanderly</h3>
+        <p class="muted">Elevating travel experiences since 2010.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="copyright">© <span id="year"></span> Wanderly Travels</div>
+    </div>
+  </footer>
+
+  <!-- =================== MODAL =================== -->
+  <dialog id="packageModal" class="modal" aria-labelledby="modalTitle">
+    <form method="dialog" class="modal-card">
+      <header class="modal-header">
+        <h3 id="modalTitle">Package Details</h3>
+        <button value="close" class="icon-btn" aria-label="Close">✕</button>
+      </header>
+      <div class="modal-body">
+        <p class="modal-text">Curious about this package? Send us a quick inquiry.</p>
+        <div class="inline">
+          <label>
+            <span class="label">Name</span>
+            <input type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            <span class="label">Email</span>
+            <input type="email" placeholder="you@example.com" required />
+          </label>
+        </div>
+        <label>
+          <span class="label">Package</span>
+          <input id="modalPackageTitle" type="text" readonly />
+        </label>
+        <label>
+          <span class="label">Message</span>
+          <textarea rows="3" placeholder="Tell us about your trip"></textarea>
+        </label>
+      </div>
+      <footer class="modal-footer">
+        <button class="btn ghost" value="cancel">Cancel</button>
+        <button class="btn primary" value="submit">Send Inquiry</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
